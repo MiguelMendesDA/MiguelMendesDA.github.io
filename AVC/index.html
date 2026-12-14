@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stroke Mortality Analysis — Miguel Mendes</title><link rel="stylesheet" href="/simple.css"></head><body><a class="skip" href="#main">Saltar para o conteúdo</a><header><a href="/">Miguel Mendes</a><nav><a href="/#projetos">Projetos</a><a href="/#sobre">Sobre</a><a href="/#contacto">Contacto</a></nav></header><main id="main"><p><a href="/#projetos">← Voltar ao portefólio</a></p><div class="detail">
+  <div class="stroke-mortality-analysis">
+    <h1>🧠 Exploring Ischemic and Hemorrhagic Stroke Mortality in Portugal</h1>
+
+    <h2>Overview</h2>
+    <p>
+      This project analyzes ischemic and hemorrhagic stroke mortality rates in Portugal using data from the ACSS on dados.gov portal. The goal is to identify seasonal patterns and trends to inform healthcare strategies and improve outcomes for stroke patients.
+    </p>
+
+    <h2>Exploratory Data Analysis (EDA)</h2>
+    <p>
+      Through Exploratory Data Analysis (EDA), I identified higher ischemic stroke mortality rates during winter months compared to other seasons. Statistical tests revealed significant differences between months for ischemic strokes, but no such seasonal pattern for hemorrhagic strokes.
+    </p>
+    <div class="chart-placeholder">
+      <img src="/img/boxplot_avc.b1e99096.png" alt="Boxplot showing ischemic stroke mortality distribution" style="width: 50%; height: auto;"/>
+    </div>
+
+    <div class="chart-placeholder">
+      <img src="/img/sazonalide_composta.a0a92d38.png" alt="Seasonal trend composite chart for stroke mortality" style="width: 30%; height: auto;"/>
+    </div>
+
+    <h2>Why I Didn't Remove Outliers</h2>
+    <p>
+      In public health data, outliers often reflect critical real-world events rather than errors or anomalies. Removing them could obscure valuable insights. Here’s why I chose to keep them:
+    </p>
+    <ul>
+      <li>
+        <strong>Outliers Represent Real Phenomena:</strong> Extreme values can indicate systemic issues, local outbreaks, or critical events in healthcare that demand attention.
+      </li>
+      <li>
+        <strong>Median as a Robust Measure:</strong> I used the median instead of the mean, as it is unaffected by extreme values, ensuring a reliable representation of central tendencies while preserving meaningful data.
+      </li>
+      <li>
+        <strong>Insights From Extremes:</strong> The January 2021 mortality peak, linked to the COVID-19 pandemic, is an example of an outlier providing critical context. Excluding it would have hidden an important connection between pandemic pressures and stroke mortality.
+      </li>
+      <li>
+        <strong>Maintaining Extreme Values:</strong> In public health data, high or low values can signal critical scenarios or specific groups requiring attention. Removing them could lead to the loss of important information.
+      </li>
+    </ul>
+
+    <h2>🚨 Hypothesis Testing - Ischemic Stroke Mortality Rate</h2>
+    <p>
+      After verifying that the data did not follow a normal distribution, using both histogram visualization and the Shapiro-Wilk test, I applied the Kruskal-Wallis test to assess statistical differences between the groups (months). The test indicated significant differences between the analyzed months.
+    </p>
+    <p>
+      As the next step, a Dunn post-hoc test was conducted, identifying which month pairs showed statistically significant differences. The results revealed:
+    </p>
+    <ul>
+      <li>Significant differences between month 2 and months 9 and 10.</li>
+      <li>Significant differences between month 3 and months 9, 10, and 11.</li>
+    </ul>
+    <p>
+      These findings suggest that months 2 and 3 behave differently from months 9, 10, and 11, indicating that factors such as seasonality may influence ischemic stroke mortality rates during certain periods.
+    </p>
+
+    <div class="chart-placeholder">
+      <img src="/img/Dunn.be092fb0.png" alt="Dunn test heatmap for ischemic stroke mortality" style="width: 30%; height: auto;"/>
+    </div>
+
+    <h2>📊 Seasonal Mortality Trends</h2>
+    <p>
+      The chart below highlights seasonal trends in ischemic stroke mortality rates.
+    </p>
+    <p>
+      The seasonal pattern, represented in green, shows consistently higher mortality rates during the initial months of the year, which correspond to the winter months in Portugal.
+    </p>
+    <p>
+      Additionally, the red highlights emphasize the peak in mortality rates observed during the lockdown period caused by the COVID-19 pandemic.
+    </p>
+
+    <!-- Placeholder for Visualization -->
+    <div class="chart-placeholder">
+      <img src="/img/Sazonalidade.8af57206.png" alt="Seasonal trend chart for ischemic stroke mortality" style="width: 30%; height: auto;"/>
+    </div>
+
+    <p>
+      Zooming in on the COVID-19 lockdown period in Portugal and analyzing the median ischemic stroke mortality rates, it is possible to observe that in the winter of 2021, the highest peak of ischemic stroke mortality rates was reached in the available records. The winter of 2021 coincided with the period when the highest number of COVID-19 patients were hospitalized in Portugal.
+    </p>
+    <p>
+      These data lead me to conclude that when hospitals are under greater pressure, this pressure has a negative impact on ischemic stroke mortality rates.
+    </p>
+
+    <!-- Placeholder for Covid Visualization -->
+    <div class="chart-placeholder">
+      <img src="/img/covid.17d217da.png" alt="COVID-19 hospitalization and ischemic stroke mortality correlation" style="width: 40%; height: auto;"/>
+    </div>
+
+    <div class="chart-placeholder">
+      <img src="/img/ourworld.8eec2422.png" alt="Our World in Data chart for COVID-19" style="width: 30%; height: auto;"/>
+    </div>
+
+    <h2>🚨 Via Verde Stroke Records</h2>
+    <p>
+      Evaluating the Via Verde stroke records published by INEM since 2022, no statistical difference between months is identified, which leads me to conclude that the increase in mortality rates does not appear to be related to an increase in stroke cases.
+    </p>
+    <p>
+      However, this hypothesis cannot be entirely ruled out, as I only have access to the INEM records and do not have data on individuals who go directly to hospitals without contacting the emergency line.
+    </p>
+
+    <div class="chart-placeholder">
+      <img src="/img/INEM.9a686bf3.png" alt="INEM stroke records chart" style="width: 30%; height: auto;"/>
+    </div>
+
+    <h2>Key Findings</h2>
+    <ul>
+      <li>Ischemic stroke mortality rates peak in winter, possibly due to longer response times and increased hospital pressure.</li>
+      <li>The January 2021 mortality spike coincided with the COVID-19 surge, highlighting the impact of healthcare system overload.</li>
+      <li>Analysis of INEM Via Verde AVC records (since 2022) showed no significant difference in the monthly number of cases, ruling out seasonal patient volume as a factor.</li>
+    </ul>
+
+    <h2>Implications</h2>
+    <p>
+      The findings emphasize the importance of mitigating hospital overload during winter and crises like pandemics. By improving system efficiency and enhancing public health literacy, we can reduce unnecessary hospital visits and improve ischemic stroke outcomes.
+    </p>
+
+    <h2>🛠️ Technologies Used</h2>
+    <ul>
+      <li><strong>Python Libraries</strong>: pandas, NumPy, matplotlib, and seaborn for data analysis and visualization.</li>
+      <li><strong>Statistical Analysis</strong>: Hypothesis testing to identify significant trends and seasonal patterns.</li>
+      <li><strong>Public Data</strong>: ACSS datasets from dados.gov and INEM Stroke Fast-Track records.</li>
+    </ul>
+  </div>
+</div></main><footer>José Miguel Mendes · <a href="https://github.com/MiguelMendesDA">GitHub</a></footer></body></html>

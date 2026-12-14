@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heart Disease Prediction — Miguel Mendes</title><link rel="stylesheet" href="/simple.css"></head><body><a class="skip" href="#main">Saltar para o conteúdo</a><header><a href="/">Miguel Mendes</a><nav><a href="/#projetos">Projetos</a><a href="/#sobre">Sobre</a><a href="/#contacto">Contacto</a></nav></header><main id="main"><p><a href="/#projetos">← Voltar ao portefólio</a></p><div class="detail">
+  <div class="heart-disease-predictor">
+    <h1>Heart Disease Prediction System</h1>
+
+     <!-- Disclaimer Section -->
+    <div class="disclaimer">
+      <p><strong>Disclaimer:</strong> This application is intended for educational purposes only. It should not be used as a substitute for professional medical advice, diagnosis, or treatment. Please consult a healthcare professional for any medical concerns or risk assessments.</p>
+    </div>
+
+    <h2>Overview</h2>
+    <p>
+      This application predicts the likelihood of heart disease based on user inputs such as age, blood pressure, cholesterol levels, and other relevant health indicators. The model utilizes machine learning techniques to provide accurate predictions, helping users understand their potential risk factors.
+    </p>
+
+    <h2>Exploratory Data Analysis (EDA)</h2>
+    <p>
+      Before training the models, I conducted an Exploratory Data Analysis (EDA) to understand the data distribution and identify key features. This step helped me uncover insights into correlations between variables and the target outcome, which guided my feature selection and model training process.
+    </p>
+
+    <h2>Model Training and Hyperparameter Tuning</h2>
+    <p>
+      I tested various machine learning algorithms and evaluated their performance using several metrics. To optimize the models, I employed GridSearch to find the best hyperparameters. After thorough testing and evaluation, I selected <strong>Gradient Boosting</strong> with adjusted hyperparameters as the best performing model.
+    </p>
+
+    <h2>Prediction Model</h2>
+    <p>
+      The system was trained on various machine learning algorithms, and different evaluation metrics were used to assess model performance, including <strong>accuracy</strong>, <strong>recall</strong>, and the <strong>Area Under the Curve (AUC)</strong> score. These metrics are essential for measuring the model's capability to correctly identify positive cases of heart disease (recall) and its ability to differentiate between classes (AUC).
+    </p>
+
+    <h3>Model Performance Comparison</h3>
+    <p>The table below summarizes the performance of each model tested:</p>
+
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>Model</th>
+          <th>Accuracy</th>
+          <th>Recall</th>
+          <th>AUC</th>
+        </tr>
+        <tr>
+          <td>Logistic Regression</td>
+          <td>0.921</td>
+          <td>0.847</td>
+          <td>0.976</td>
+        </tr>
+        <tr>
+          <td>Gradient Boosting</td>
+          <td>0.957</td>
+          <td>0.921</td>
+          <td>0.991</td>
+        </tr>
+        <tr>
+          <td>Random Forest</td>
+          <td>0.956</td>
+          <td>0.916</td>
+          <td>0.989</td>
+        </tr>
+        <tr>
+          <td>K-Nearest Neighbors (KNN)</td>
+          <td>0.949</td>
+          <td>0.900</td>
+          <td>0.976</td>
+        </tr>
+        <tr>
+          <td><strong>Gradient Boosting Hyper</strong></td>
+          <td><strong>0.959</strong></td>
+          <td><strong>0.920</strong></td>
+          <td><strong>0.993</strong></td>
+        </tr>
+      </table>
+    </div>
+
+    <h2>🛠️ Technologies Used</h2>
+    <ul>
+      <li><strong>Gradient Boosting</strong>: Machine learning model for high accuracy in heart disease prediction.</li>
+      <li><strong>Random Forest, Logistic Regression, KNN</strong>: Other algorithms used for model comparison.</li>
+      <li><strong>Python Libraries</strong>: Libraries such as NumPy, scikit-learn, and pandas for data processing and model training.</li>
+    </ul>
+
+    <h2>📊 Model Insights</h2>
+    <p>
+      The best performing model, Gradient Boosting with hyperparameter tuning, achieved an accuracy of 95.9%, a recall of 92.0%, and an AUC of 0.993. This version of the model demonstrates excellent predictive power and a high degree of differentiation between positive and negative cases, making it ideal for real-world application in heart disease risk prediction.
+    </p>
+
+    <h2>Test the Application</h2>
+    <p>
+      Curious about your heart disease risk? Click the "Try It Now" button to enter your health data and receive a risk assessment. This demo does not store data, ensuring complete privacy.
+    </p>
+
+    <div class="buttons">
+      <a 
+        href="https://github.com/MiguelMendesDA/HeartDiseasePrediction" 
+        target="_blank" 
+        class="github-button"
+        aria-label="View the project on GitHub"
+      >
+        View on GitHub
+      </a>
+      <a 
+        href="/heartdiseasepredict/" 
+        class="try-button" 
+        aria-label="Try the Heart Disease Predictor application"
+      >
+        Try It Now
+      </a>
+    </div>
+  </div>
+</div></main><footer>José Miguel Mendes · <a href="https://github.com/MiguelMendesDA">GitHub</a></footer></body></html>

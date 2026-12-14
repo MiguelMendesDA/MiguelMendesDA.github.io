@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SQL Project — Miguel Mendes</title><link rel="stylesheet" href="/simple.css"></head><body><a class="skip" href="#main">Saltar para o conteúdo</a><header><a href="/">Miguel Mendes</a><nav><a href="/#projetos">Projetos</a><a href="/#sobre">Sobre</a><a href="/#contacto">Contacto</a></nav></header><main id="main"><p><a href="/#projetos">← Voltar ao portefólio</a></p><div class="detail">
+  <div class="sql-project">
+    <h1>SQL Project: Analytics Consulting for Ironhack</h1>
+
+    <h2>Project Overview</h2>
+    <p>
+      This project was carried out by a dedicated team of analysts. We were hired by Ironhack to perform an analytics consulting project to understand Ironhack's competitive landscape: which other coding schools are there and what drives their success or lack thereof relative to Ironhack.
+    </p>
+
+    <h2>Project Goal</h2>
+    <p>
+      The goal of this project is to conduct a comprehensive analysis of the coding bootcamp market, with a specific focus on Ironhack. The aim is to provide actionable insights and recommendations for improving Ironhack's competitiveness and addressing areas of improvement in their business model.
+    </p>
+
+    <h2>Market Overview</h2>
+    <p>
+      With available public information, we gather information on coding bootcamps markets, including market performance, revenue, and growth based on reports from different sources (cited in our presentation). The market forecast is unfortunately not available without charge, but the general sentiment over market growth is given based on diverse websites and sample forecast reports.
+    </p>
+
+    <h2>Competitiveness Landscape</h2>
+    <p>
+      Through CareerKarma (a stats website focusing on US bootcamps) and Switchup, we scraped information on the most popular bootcamps (based on the number of graduates, ranking from students, etc.). We filtered the list to 8 schools and from here scraped more information from switchup.org over ranking and comments (we inspect the URL of the Switchup website to find school_id). We use Python to clean and manipulate data and run queries to create a table that concatenates information scraped from websites and then connects with SQL to generate an ERD.
+    </p>
+    <p>
+      As we realize that some schools offer completely different courses and/or have a very low number of reviews (below 500 over 10 years), we narrowed down to 1 competitor: Le Wagon.
+    </p>
+
+    <h2>Ironhack vs. Le Wagon</h2>
+    <ul>
+      <li>Le Wagon has better and more consistent reviews, making it a good benchmark for Ironhack to identify what is missing in their current business model.</li>
+      <li>Both offer similar courses and course structure, but Le Wagon has a stronger global presence except for the US.</li>
+      <li>Based on marketing material, Le Wagon offers better job assurance, which might be a reason for the declining rating of Ironhack.</li>
+      <li>In parallel, we used a "word cloud" to analyze negative rankings/comments about Ironhack to find root causes.</li>
+    </ul>
+    <p>
+      Through the above web scraper and word cloud, we identify the strengths and weaknesses of Ironhack.
+    </p>
+
+    <h2>Recommendations</h2>
+    <p>
+      Before coming up with an action plan, we also take a step back to look at market demand and student motivation for coding. The survey on Switchup shows the most common motivation is for career advancement. This further confirms our observation that Ironhack should improve their job support service.
+    </p>
+    <p>
+      With the above information, we provide our recommendations but admit there are limitations in terms of data interpretation due to the availability of the database.
+    </p>
+
+    <h2>🔧 Tools Used</h2>
+    <ul>
+      <li><strong>Pandas</strong>: For data manipulation and analysis</li>
+      <li><strong>NumPy</strong>: For numerical computations</li>
+      <li><strong>BeautifulSoup</strong>: For web scraping</li>
+      <li><strong>Matplotlib & Seaborn</strong>: For data visualization and graphical representations</li>
+      <li><strong>MySQL Connector</strong>: For database connections and queries</li>
+      <li><strong>WordCloud</strong>: For visualizing textual data</li>
+      <li><strong>NLTK</strong>: For natural language processing tasks</li>
+    </ul>
+
+    <h2>Explore the Data</h2>
+    <p>
+      👉🏼 You can check out the full analysis and code on my GitHub repository.
+    </p>
+  </div>
+
+  <!-- Botão movido para fora da caixa principal -->
+  <div class="buttons">
+    <a 
+      href="https://github.com/MiguelMendesDA/SQL-Project" 
+      target="_blank" 
+      class="github-button"
+      aria-label="View the project on GitHub"
+    >
+      View on GitHub
+    </a>
+  </div>
+</div></main><footer>José Miguel Mendes · <a href="https://github.com/MiguelMendesDA">GitHub</a></footer></body></html>

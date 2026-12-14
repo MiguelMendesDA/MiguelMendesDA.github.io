@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skin AI — Miguel Mendes</title><link rel="stylesheet" href="/simple.css"></head><body><a class="skip" href="#main">Saltar para o conteúdo</a><header><a href="/">Miguel Mendes</a><nav><a href="/#projetos">Projetos</a><a href="/#sobre">Sobre</a><a href="/#contacto">Contacto</a></nav></header><main id="main"><p><a href="/#projetos">← Voltar ao portefólio</a></p><div class="detail">
+  <div class="skin-ai-project">
+    <h1>Skin Cancer Detection System</h1>
+
+    <h2>Overview</h2>
+    <p>
+      🩺🌟 This Flask application is designed to detect skin cancer based on user input and uploaded images. It utilizes machine learning models to make predictions about skin lesions and provides users with information about the likelihood of malignancy. Let’s explore its features! 🩺🌟
+    </p>
+
+    <h2>Prediction Model</h2>
+    <p>
+      The prediction model is built using a supervised deep learning approach, specifically a Convolutional Neural Network (CNN). This model evaluates images of skin lesions to predict whether they are benign or suspicious for malignancy. 
+      The data used for training the model included images from diverse sources, and due to the imbalance in the dataset, oversampling of the minority class (malignant) was necessary. 
+      The model demonstrates high accuracy in predicting benign lesions, with a commendable recall rate that minimizes false negatives. However, its performance in predicting malignancy is less effective; nonetheless, the tolerability of false positives is preferred over false negatives in this context.
+    </p>
+    <p>
+      Despite its strengths, there is room for improvement in accurately identifying and predicting the minority class. Enhancements in image preprocessing and feature engineering techniques could significantly boost overall model performance. 
+      The model's training and validation loss curves, along with accuracy metrics, indicate good generalization, with an optimal epoch reached at 85 out of 100, suggesting effective learning of patterns in the data. 
+      The ROC curve illustrates a classifier with an AUC of 0.86, demonstrating strong discrimination ability between positive and negative classes, thereby establishing reliable predictive power for classification tasks.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>🔒 User authentication system: Secure registration, login, and logout.</li>
+      <li>🖼️ Skin lesion prediction: Input details and upload an image for malignancy predictions.</li>
+      <li>📊 Comparison of skin lesions: Track changes over time with predictions.</li>
+      <li>👤 Profile management: Upload and manage profile photos.</li>
+      <li>🔑 Password recovery: Easily reset forgotten passwords.</li>
+    </ul>
+
+    <h2>🛠️ Technologies Used</h2>
+    <ul>
+      <li><strong>Flask</strong>: Web framework for building the application.</li>
+      <li><strong>TensorFlow</strong>: Library for machine learning predictions.</li>
+      <li><strong>MySQL</strong>: Database for user data and prediction results.</li>
+      <li><strong>HTML/CSS</strong>: Frontend languages for UI design.</li>
+      <li><strong>JavaScript</strong>: Used for client-side interactions.</li>
+      <li><strong>Other Libraries</strong>: NumPy, OpenCV, Pillow, etc.</li>
+    </ul>
+
+    <h2>🙏 Acknowledgments</h2>
+    <p>
+      I would like to extend my sincere gratitude to The International Skin Imaging Collaboration (ISIC) for providing access to their repository of skin imaging data. Their contributions were instrumental in developing and training the machine learning models used in this application.
+    </p>
+
+      <h2>Test the Application</h2>
+    <p>
+     
+      Curious to see how the model works? Click on the "Try It Now" button to test the prediction model with your own image. Don't worry, no data or information will be stored—this demo is purely to showcase how the machine learning model makes predictions. 
+      Please note that advanced features like database integration, profile management, and comparison with previous predictions have not been added at this stage. The focus here is on demonstrating the model's prediction functionality.
+    </p>
+  </div>
+
+    <div class="buttons">
+      <a 
+        href="https://github.com/MiguelMendesDA/SkinAI_App" 
+        target="_blank" 
+        class="github-button"
+        aria-label="View the project on GitHub"
+      >
+        View on GitHub
+      </a>
+      <a 
+        href="/predict/" 
+        class="try-button" 
+        aria-label="Try the Skin AI Predictor application"
+      >
+        Try It Now
+      </a>
+    </div>
+
+</div></main><footer>José Miguel Mendes · <a href="https://github.com/MiguelMendesDA">GitHub</a></footer></body></html>
